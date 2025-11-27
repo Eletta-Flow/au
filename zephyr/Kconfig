@@ -1,0 +1,5 @@
+config AU
+  bool "AU (Au Units Library)"
+  depends on CPP
+  help
+    This option enables the 'Au Units' library.
